@@ -1,33 +1,12 @@
-package at.akunatur.cropsy.core.util;
+package net.stehschnitzel.cropsy.common.items;
 
 import java.util.Random;
 
-import javax.annotation.Nullable;
-
-import at.akunatur.cropsy.config.RandomPlacer;
-import net.minecraft.advancements.CriteriaTriggers;
-import net.minecraft.block.Block;
-import net.minecraft.block.BlockState;
-import net.minecraft.block.Blocks;
-import net.minecraft.block.SoundType;
-import net.minecraft.entity.player.PlayerEntity;
-import net.minecraft.entity.player.ServerPlayerEntity;
-import net.minecraft.item.BlockItem;
-import net.minecraft.item.BlockItemUseContext;
-import net.minecraft.item.Item;
-import net.minecraft.item.ItemStack;
-import net.minecraft.item.ItemUseContext;
-import net.minecraft.nbt.CompoundNBT;
-import net.minecraft.server.MinecraftServer;
-import net.minecraft.state.Property;
-import net.minecraft.state.StateContainer;
-import net.minecraft.tileentity.TileEntity;
-import net.minecraft.util.ActionResultType;
-import net.minecraft.util.SoundCategory;
-import net.minecraft.util.SoundEvent;
-import net.minecraft.util.math.BlockPos;
-import net.minecraft.util.math.shapes.ISelectionContext;
-import net.minecraft.world.World;
+import net.minecraft.world.item.BlockItem;
+import net.minecraft.world.item.Item;
+import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.Blocks;
+import net.stehschnitzel.cropsy.CropsyConfig;
 
 public class CropItem extends BlockItem {
 
@@ -62,7 +41,7 @@ public class CropItem extends BlockItem {
 	 */
 
 	public Block getBlock() {
-		return this.getBlockRaw() == null ? null : this.getBlockRaw().delegate.get();
+		return this.getBlockRaw() == null ? null : this.getBlockRaw();
 	}
 
 	private Block getBlockRaw() {
@@ -71,7 +50,7 @@ public class CropItem extends BlockItem {
 
 	public static Block random(Block bl1, Block bl2, Block bl3, Block bl4, int ch1, int ch2, int ch3, int ch4) {
 		Random rand = new Random();
-		int zahl = rand.nextInt(100 + RandomPlacer.random_picker.get());
+		int zahl = rand.nextInt(100 + CropsyConfig.random_picker.get());
 
 		if (zahl > 0 && zahl < (0 + ch1)) {
 			return bl1;
