@@ -4,15 +4,13 @@ import java.util.Random;
 
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.Item;
-import net.minecraft.world.level.block.Blocks;
 import net.minecraftforge.eventbus.api.IEventBus;
 import net.minecraftforge.registries.DeferredRegister;
 import net.minecraftforge.registries.ForgeRegistries;
 import net.minecraftforge.registries.RegistryObject;
 import net.stehschnitzel.cropsy.Cropsy;
-import net.stehschnitzel.cropsy.common.items.CropItem;
 
-public class ItemInit {
+public class CroItemInit {
 	public static final DeferredRegister<Item> ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS, Cropsy.MOD_ID);
 	public static final DeferredRegister<Item> VANILLA_ITEMS = DeferredRegister.create(ForgeRegistries.ITEMS,
 			"minecraft");
@@ -20,7 +18,11 @@ public class ItemInit {
 	Random block = new Random();
 	
 	public static final RegistryObject<BlockItem> CROPSY_BLOCK = ITEMS.register("cropsy_block",
-			() -> new BlockItem(BlockInit.CROPSY_BLOCK.get(), new Item.Properties()));
+			() -> new BlockItem(CroBlockInit.CROPSY_STEM.get(), new Item.Properties()));
+
+
+    public static final RegistryObject<BlockItem> CROPSY_VEIN = ITEMS.register("cropsy_vein",
+            () -> new BlockItem(CroBlockInit.CROPSY_VEIN.get(), new Item.Properties()));
 
     /*
 	public static final RegistryObject<CropItem> WHEAT_SEEDS = VANILLA_ITEMS.register("wheat_seeds",

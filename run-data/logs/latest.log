@@ -20,8 +20,8 @@
 java.lang.IllegalArgumentException: Cannot set property IntegerProperty{name=age, clazz=class java.lang.Integer, values=[0, 1, 2, 3, 4, 5, 6, 7]} as it does not exist in Block{minecraft:air}
 	at TRANSFORMER/minecraft@1.20.1/net.minecraft.world.level.block.state.StateHolder.setValue(StateHolder.java:111)
 	at TRANSFORMER/minecraft@1.20.1/net.minecraft.world.level.block.CropBlock.<init>(CropBlock.java:31)
-	at TRANSFORMER/cropsy@0.1.0-alpha/net.stehschnitzel.cropsy.common.blocks.CropsyBlock.<init>(CropsyBlock.java:33)
-	at TRANSFORMER/cropsy@0.1.0-alpha/net.stehschnitzel.cropsy.init.BlockInit.lambda$static$0(BlockInit.java:18)
+	at TRANSFORMER/cropsy@0.1.0-alpha/net.stehschnitzel.cropsy.common.blocks.CropsyVein.<init>(CropsyBlock.java:33)
+	at TRANSFORMER/cropsy@0.1.0-alpha/net.stehschnitzel.cropsy.init.CroBlockInit.lambda$static$0(BlockInit.java:18)
 	at TRANSFORMER/forge@47.4.18/net.minecraftforge.registries.DeferredRegister.lambda$addEntries$1(DeferredRegister.java:386)
 	at TRANSFORMER/forge@47.4.18/net.minecraftforge.registries.RegisterEvent.register(RegisterEvent.java:59)
 	at TRANSFORMER/forge@47.4.18/net.minecraftforge.registries.DeferredRegister.addEntries(DeferredRegister.java:386)
@@ -68,8 +68,8 @@ java.lang.IllegalArgumentException: Cannot set property IntegerProperty{name=age
 java.lang.IllegalArgumentException: Cannot set property IntegerProperty{name=age, clazz=class java.lang.Integer, values=[0, 1, 2, 3, 4, 5, 6, 7]} as it does not exist in Block{minecraft:air}
 	at net.minecraft.world.level.block.state.StateHolder.setValue(StateHolder.java:111) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/:?]
 	at net.minecraft.world.level.block.CropBlock.<init>(CropBlock.java:31) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/:?]
-	at net.stehschnitzel.cropsy.common.blocks.CropsyBlock.<init>(CropsyBlock.java:33) ~[%23196!/:?]
-	at net.stehschnitzel.cropsy.init.BlockInit.lambda$static$0(BlockInit.java:18) ~[%23196!/:?]
+	at net.stehschnitzel.cropsy.common.blocks.CropsyVein.<init>(CropsyBlock.java:33) ~[%23196!/:?]
+	at net.stehschnitzel.cropsy.init.CroBlockInit.lambda$static$0(BlockInit.java:18) ~[%23196!/:?]
 	at net.minecraftforge.registries.DeferredRegister.lambda$addEntries$1(DeferredRegister.java:386) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
 	at net.minecraftforge.registries.RegisterEvent.register(RegisterEvent.java:59) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
 	at net.minecraftforge.registries.DeferredRegister.addEntries(DeferredRegister.java:386) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
@@ -120,7 +120,7 @@ java.lang.IllegalArgumentException: Cannot set property IntegerProperty{name=age
 java.lang.NullPointerException: Registry Object not present: cropsy:cropsy_block
 	at java.base/java.util.Objects.requireNonNull(Objects.java:336)
 	at TRANSFORMER/forge@47.4.18/net.minecraftforge.registries.RegistryObject.get(RegistryObject.java:204)
-	at TRANSFORMER/cropsy@0.1.0-alpha/net.stehschnitzel.cropsy.init.ItemInit.lambda$static$0(ItemInit.java:23)
+	at TRANSFORMER/cropsy@0.1.0-alpha/net.stehschnitzel.cropsy.init.CroItemInit.lambda$static$0(ItemInit.java:23)
 	at TRANSFORMER/forge@47.4.18/net.minecraftforge.registries.DeferredRegister.lambda$addEntries$1(DeferredRegister.java:386)
 	at TRANSFORMER/forge@47.4.18/net.minecraftforge.registries.RegisterEvent.register(RegisterEvent.java:59)
 	at TRANSFORMER/forge@47.4.18/net.minecraftforge.registries.DeferredRegister.addEntries(DeferredRegister.java:386)
@@ -167,7 +167,7 @@ java.lang.NullPointerException: Registry Object not present: cropsy:cropsy_block
 java.lang.NullPointerException: Registry Object not present: cropsy:cropsy_block
 	at java.util.Objects.requireNonNull(Objects.java:336) ~[?:?]
 	at net.minecraftforge.registries.RegistryObject.get(RegistryObject.java:204) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
-	at net.stehschnitzel.cropsy.init.ItemInit.lambda$static$0(ItemInit.java:23) ~[%23196!/:?]
+	at net.stehschnitzel.cropsy.init.CroItemInit.lambda$static$0(ItemInit.java:23) ~[%23196!/:?]
 	at net.minecraftforge.registries.DeferredRegister.lambda$addEntries$1(DeferredRegister.java:386) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
 	at net.minecraftforge.registries.RegisterEvent.register(RegisterEvent.java:59) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
 	at net.minecraftforge.registries.DeferredRegister.addEntries(DeferredRegister.java:386) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
@@ -275,8 +275,8 @@ java.lang.RuntimeException: null
 	Caused by: java.lang.IllegalArgumentException: Cannot set property IntegerProperty{name=age, clazz=class java.lang.Integer, values=[0, 1, 2, 3, 4, 5, 6, 7]} as it does not exist in Block{minecraft:air}
 		at net.minecraft.world.level.block.state.StateHolder.setValue(StateHolder.java:111) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/:?]
 		at net.minecraft.world.level.block.CropBlock.<init>(CropBlock.java:31) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23191!/:?]
-		at net.stehschnitzel.cropsy.common.blocks.CropsyBlock.<init>(CropsyBlock.java:33) ~[%23196!/:?]
-		at net.stehschnitzel.cropsy.init.BlockInit.lambda$static$0(BlockInit.java:18) ~[%23196!/:?]
+		at net.stehschnitzel.cropsy.common.blocks.CropsyVein.<init>(CropsyBlock.java:33) ~[%23196!/:?]
+		at net.stehschnitzel.cropsy.init.CroBlockInit.lambda$static$0(BlockInit.java:18) ~[%23196!/:?]
 		at net.minecraftforge.registries.DeferredRegister.lambda$addEntries$1(DeferredRegister.java:386) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
 		at net.minecraftforge.registries.RegisterEvent.register(RegisterEvent.java:59) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
 		at net.minecraftforge.registries.DeferredRegister.addEntries(DeferredRegister.java:386) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
@@ -324,7 +324,7 @@ java.lang.RuntimeException: null
 	Caused by: java.lang.NullPointerException: Registry Object not present: cropsy:cropsy_block
 		at java.util.Objects.requireNonNull(Objects.java:336) ~[?:?]
 		at net.minecraftforge.registries.RegistryObject.get(RegistryObject.java:204) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
-		at net.stehschnitzel.cropsy.init.ItemInit.lambda$static$0(ItemInit.java:23) ~[%23196!/:?]
+		at net.stehschnitzel.cropsy.init.CroItemInit.lambda$static$0(ItemInit.java:23) ~[%23196!/:?]
 		at net.minecraftforge.registries.DeferredRegister.lambda$addEntries$1(DeferredRegister.java:386) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
 		at net.minecraftforge.registries.RegisterEvent.register(RegisterEvent.java:59) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
 		at net.minecraftforge.registries.DeferredRegister.addEntries(DeferredRegister.java:386) ~[forge-1.20.1-47.4.18_mapped_parchment_2023.09.03-1.20.1-recomp.jar%23190%23197!/:?]
